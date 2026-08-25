@@ -1,0 +1,4 @@
+# Dahili ekonomi dosyasi - Vault yoksa kullanilir
+# Oyuncu bakiyeleri burada saklanir
+# Bakiyeler: UUID: bakiye
+balances: {}

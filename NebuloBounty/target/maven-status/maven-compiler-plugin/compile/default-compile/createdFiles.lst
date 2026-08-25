@@ -1,0 +1,7 @@
+com\nebulo\bounty\listeners\PlayerDeathListener.class
+com\nebulo\bounty\menu\BountyMenu.class
+com\nebulo\bounty\listeners\MenuClickListener.class
+com\nebulo\bounty\commands\BountyCommand.class
+com\nebulo\bounty\managers\BountyManager.class
+com\nebulo\bounty\managers\EconomyManager.class
+com\nebulo\bounty\NebuloBounty.class

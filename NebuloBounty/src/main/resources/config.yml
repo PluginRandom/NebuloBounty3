@@ -1,0 +1,25 @@
+# BURAYI KENDI SUNUCUNUZA GORE AYARLAYABILIRSINIZ
+gui:
+  title: "&6&lBounty Tablosu"
+  size: 54
+  # border-color: Sandik menunun etrafindaki cam renkleri
+  border-color: ORANGE_STAINED_GLASS_PANE
+
+# Mesajlar
+messages:
+  bounty-placed: "&a{player} kisisinin basina &e${amount} &aodul koydunuz."
+  bounty-placed-others: "&e{player} kisisinin basina &a${amount} &eodul kondu."
+  bounty-kill: "&aKatilin! &e{victim} oyuncusunu oldurerek &a${amount} &eodulu kazandin!"
+  bounty-suicide: "&eIntihar ettigin icin uzerindeki &a${amount} &eodulu kendi hesabina iade edildi."
+  no-money: "&cYeterli bakiyeniz yok! Gerekli: &e${amount}"
+  player-not-found: "&cOyuncu bulunamadi!"
+  self-target: "&cUzerinize kendiniz bounty koyamazsiniz!"
+  invalid-amount: "&cGecersiz miktar!"
+  no-bounty: "&cUzerinizde bounty yok."
+  bounty-list-title: "&6&lAktif Bounty'ler"
+  bounty-list-empty: "&eSu an aktif bounty yok."
+  bounty-list-entry: "&e{player}: &a${amount}"
+  bounty-top-title: "&6&lTop 10 Bounty"
+  bounty-top-empty: "&eSu an siralamada bounty yok."
+  bounty-top-entry: "&e#{rank} {player}: &a${amount}"
+  usage: "&eKullanim: /bounty | /bounty <oyuncu> <miktar>"
